@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T19:28:04.579Z",
+  "generated_at": "2026-11-28T17:03:51.955Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-11-19T19:27:58.929Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:2": {
+      "kind": "problem",
+      "id": "2",
+      "title": "Transpose of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/2",
+      "path": "problems/0002-transpose-of-a-matrix",
+      "first_solved_at": "2026-11-28T17:03:49.551Z",
+      "last_pushed_at": "2026-11-28T17:03:49.551Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
