@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:51:16.042Z",
+  "generated_at": "2026-11-30T14:53:45.690Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -169,6 +169,19 @@
       "last_pushed_at": "2026-11-30T14:51:15.208Z",
       "language": "python",
       "lines": 67
+    },
+    "problem:35": {
+      "kind": "problem",
+      "id": "35",
+      "title": "Convert Vector to Diagonal Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/35",
+      "path": "problems/0035-convert-vector-to-diagonal-matrix",
+      "first_solved_at": "2026-11-30T14:53:44.841Z",
+      "last_pushed_at": "2026-11-30T14:53:44.841Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
